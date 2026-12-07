@@ -1,8 +1,10 @@
-<div align="left">
-  <a href="https://mforbeskr.github.io">
-    <img src="https://shields.io" alt="Portfolio" />
-  </a>
-  <a href="https://github.com">
-    <img src="https://shields.io" alt="4bestudio" />
-  </a>
-</div>
+```mermaid
+flowchart LR
+    A[Visited portfolio?] -- No --> B[Handstand bribe] --> A
+    A -- Yes --> C[[mforbeskr.github.io]]
+    C ~~~ D[ ]
+
+    click C "https://mforbeskr.github.io" _blank
+    style C fill:#6366f1,stroke:#4f46e5,color:#fff
+    style D fill:none,stroke:none
+```
