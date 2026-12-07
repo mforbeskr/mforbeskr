@@ -1,7 +1,7 @@
 ```mermaid
 flowchart LR
-    A["Visited my portfolio?"] -- No --> B["I do handstands &<br/>love Korean food.<br/>Anyway, have you"] --> A
-    A -- Yes --> C[["mforbeskr.github.io"]]
+    A["Seen mforbeskr.github.io?"] -- No --> B["Warning: Infinite loop.<br/>Also I do handstands.<br/>So... have you"] --> A
+    A -- Yes --> C[["Enter Portfolio →"]]
     C ~~~ D["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
 
     click C "https://mforbeskr.github.io" "Visit Magnus's Portfolio" _blank
