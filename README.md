@@ -1,6 +1,6 @@
 ```mermaid
 flowchart LR
-    A[Visited portfolio?] -- No --> B[Handstand bribe] --> A
+    A[Visited portfolio?] -- No --> B[Okay, but I can do a handstand and I love Korean food. Oh, btw have you] --> A
     A -- Yes --> C[[mforbeskr.github.io]]
     C ~~~ D[ ]
 
