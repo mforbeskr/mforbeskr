@@ -1,8 +1,7 @@
-```text
+<pre>
 ┌──────────────────────────────────────────────────────────────────┐
-│  > Building Tackly & Jumpo @ 4bestudio                           │
-│  > Fun facts: Korean food enthusiast & handstand practitioner    │
-│  > Status: Waiting for you to visit the portfolio...             │
+│  &gt; Building Tackly &amp; Jumpo @ <a href="https://github.com">4bestudio</a>                           │
+│  &gt; Fun facts: Korean food enthusiast &amp; handstand practitioner    │
+│  &gt; Status: Waiting for you to visit my <a href="https://mforbeskr.github.io">portfolio</a>...              │
 └──────────────────────────────────────────────────────────────────┘
-```
-**[Portfolio: mforbeskr.github.io](https://mforbeskr.github.io)**
+</pre>
